@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "kr.asmbl.figuraflashback.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FlashbackRecorderMixin",
+    "LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

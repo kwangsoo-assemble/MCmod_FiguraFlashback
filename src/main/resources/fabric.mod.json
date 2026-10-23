@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${display_name}",
+  "description": "${description}",
+  "authors": [
+    "${authors}"
+  ],
+  "contact": {
+    "sources": "https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "kr.asmbl.figuraflashback.FiguraFlashback"
+    ]
+  },
+  "mixins": [
+    "figura_flashback.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": "1.21.8",
+    "fabric-api": "*",
+    "figura": ">=${figura_version}",
+    "flashback": ">=${flashback_version}"
+  }
+}

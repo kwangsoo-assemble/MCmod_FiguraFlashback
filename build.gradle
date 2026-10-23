@@ -1,0 +1,62 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = "${project.mod_version}+${project.minecraft_version}"
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+loom {
+	mods {
+		"figura_flashback" {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modCompileOnly "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// 커스텀 Figura 포크 (../../group_figura/figura_core_internal 빌드 산출물을 .libs 에 복사) — 런타임에는 게임의 Figura 가 쓴다
+	modCompileOnly files(".libs/${project.figura_jar}")
+}
+
+processResources {
+	def props = [
+		"version"          : project.version,
+		"mod_id"           : project.archives_base_name,
+		"display_name"     : project.display_name,
+		"description"      : project.description,
+		"authors"          : project.authors,
+		"figura_version"   : project.figura_version,
+		"flashback_version": project.flashback_version,
+	]
+	inputs.properties props
+
+	filesMatching("fabric.mod.json") {
+		expand props
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = "UTF-8"
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	def name = project.base.archivesName.get()
+	from("LICENSE") {
+		rename { "${it}_${name}" }
+	}
+}
