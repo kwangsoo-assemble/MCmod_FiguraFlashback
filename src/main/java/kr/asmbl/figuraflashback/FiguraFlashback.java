@@ -19,7 +19,7 @@ public class FiguraFlashback implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         // 재생 때 Flashback 이 녹화된 패킷을 클라 파이프라인으로 다시 흘린다 — 타입이 등록돼 있어야 풀린다
-        PayloadTypeRegistry.playS2C().register(AvatarPayload.TYPE, AvatarPayload.CODEC);
+        PayloadTypeRegistry.clientboundPlay().register(AvatarPayload.TYPE, AvatarPayload.CODEC);
         ClientPlayNetworking.registerGlobalReceiver(AvatarPayload.TYPE, (payload, context) -> AvatarReplay.onPayload(payload));
 
         AvatarManager.addAvatarLoadListener(AvatarRecording::onAvatarLoaded);

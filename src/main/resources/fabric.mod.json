@@ -21,8 +21,9 @@
     "figura_flashback.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16",
-    "minecraft": "1.21.8",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
     "fabric-api": "*",
     "figura": ">=${figura_version}",
     "flashback": ">=${flashback_version}"

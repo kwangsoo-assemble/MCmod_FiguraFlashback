@@ -3,7 +3,7 @@ package kr.asmbl.figuraflashback;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 import java.util.UUID;
 
@@ -15,7 +15,7 @@ import java.util.UUID;
 public record AvatarPayload(UUID owner, String hash, boolean full, int part, int parts, byte[] data) implements CustomPacketPayload {
     public static final int MAX_PART = 900_000;
 
-    public static final Type<AvatarPayload> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath("figura_flashback", "avatar"));
+    public static final Type<AvatarPayload> TYPE = new Type<>(Identifier.fromNamespaceAndPath("figura_flashback", "avatar"));
 
     public static final StreamCodec<FriendlyByteBuf, AvatarPayload> CODEC = CustomPacketPayload.codec(AvatarPayload::write, AvatarPayload::read);
 
