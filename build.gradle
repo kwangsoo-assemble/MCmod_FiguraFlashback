@@ -23,7 +23,7 @@ dependencies {
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	compileOnly "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-	// 커스텀 Figura 포크 (../../group_figura/figura_core_internal_26.4 빌드 산출물을 .libs 에 복사) — 런타임에는 게임의 Figura 가 쓴다
+	// 커스텀 Figura 포크 (../../group_figura/figura_core_internal_26.4.1 빌드 산출물을 .libs 에 복사) — 런타임에는 게임의 Figura 가 쓴다
 	compileOnly files(".libs/${project.figura_jar}")
 }
 
