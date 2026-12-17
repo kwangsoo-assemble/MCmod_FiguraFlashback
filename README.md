@@ -41,20 +41,20 @@ Code: `mixin/LevelRendererMixin.java`
 That is a feature of the **core fork**, not this add-on — right-click a player with a debug stick to open a wardrobe for them (works outside replays too).
 See [MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork) README §17.
 
-## 26.4 branch (test build)
+## 26.4.1 branch (test build)
 
-There is a separate test branch, [`26.4`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/26.4), for Minecraft **26.4**.
-`main` (1.21.8) is unchanged, and this README is kept identical on both branches (`main` and `26.4`).
+There is a separate test branch, [`26.4.1`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/26.4.1), for Minecraft **26.4.1**.
+`main` (1.21.8) is unchanged, and this README is kept identical on both branches (`main` and `26.4.1`).
 
 | Item | Value |
 |---|---|
-| Minecraft | 26.4 (Fabric) |
+| Minecraft | 26.4.1 (Fabric) |
 | Java | 25 |
-| Mod version | `0.1.0+26.4` |
-| Requires | Fabric API `0.169.3+26.4` · the `26.4` branch of MCmod_Figura_quadaFork (`0.1.6.25+26.4`) · Flashback `0.50.0` or later |
-| Release | Not yet — it will be `v0.1.0+26.4`, not marked as "Latest", so it does not get mixed up with the 1.21.8 releases |
+| Mod version | `0.1.0+26.4.1` |
+| Requires | Fabric API `0.169.5+26.4.1` · the `26.4.1` branch of MCmod_Figura_quadaFork (`0.1.6.25+26.4`) · Flashback `0.50.0` or later |
+| Release | Not yet — it will be `v0.1.0+26.4.1`, not marked as "Latest", so it does not get mixed up with the 1.21.8 releases |
 
-- **Differences from `main`** — 26.4 has no `LevelRenderer.renderEntity`, so hidden players are cut where 26.4 picks the entities to draw (`EntityRenderDispatcher.shouldRender`).
+- **Differences from `main`** — 26.4.1 has no `LevelRenderer.renderEntity`, so hidden players are cut where 26.4.1 picks the entities to draw (`EntityRenderDispatcher.shouldRender`).
   The result is the same: no render state is made for them, so the body, Figura parts (world parts too), name tag, shadow and held items all disappear together.
   Two renamed APIs: `ResourceLocation` → `Identifier` · `PayloadTypeRegistry.playS2C()` → `clientboundPlay()`.
 - Build: JDK 25 · Loom 1.19.7 without mappings (26.x is not obfuscated) · Gradle 9.8 · put `figura-0.1.6.25+26.4-fabric-mc.jar` in `.libs/` → `build/libs/figura_flashback-0.1.0+26.4.jar`
@@ -122,20 +122,20 @@ Flashback 은 «내보낼 때 숨김» 을 켠 플레이어를 투명화 상태�
 이 애드온이 아니라 **코어 포크**의 기능이다 — 디버그 막대기로 플레이어를 우클릭하면 «남 세팅용 옷장» 이 열린다(리플레이 밖에서도 된다).
 [MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork) README §17.
 
-## 26.4 가지 (시험판)
+## 26.4.1 가지 (시험판)
 
-Minecraft **26.4** 용 시험 가지 [`26.4`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/26.4) 가 따로 있다.
-main(1.21.8)은 그대로이고, 이 README 는 두 가지(`main` · `26.4`)에 같은 글로 둔다.
+Minecraft **26.4.1** 용 시험 가지 [`26.4.1`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/26.4.1) 가 따로 있다.
+main(1.21.8)은 그대로이고, 이 README 는 두 가지(`main` · `26.4.1`)에 같은 글로 둔다.
 
 | 항목 | 값 |
 |---|---|
-| 게임 버전 | Minecraft 26.4 (Fabric) |
+| 게임 버전 | Minecraft 26.4.1 (Fabric) |
 | Java | 25 |
-| 모드 버전 | `0.1.0+26.4` |
-| 필요한 것 | Fabric API `0.169.3+26.4` · MCmod_Figura_quadaFork 의 `26.4` 가지 (`0.1.6.25+26.4`) · Flashback `0.50.0` 이상 |
-| 릴리스 | 아직 없다 — `v0.1.0+26.4` 로 낸다 · 1.21.8 판과 섞이지 않게 «Latest» 로 표시하지 않는다 |
+| 모드 버전 | `0.1.0+26.4.1` |
+| 필요한 것 | Fabric API `0.169.5+26.4.1` · MCmod_Figura_quadaFork 의 `26.4.1` 가지 (`0.1.6.25+26.4`) · Flashback `0.50.0` 이상 |
+| 릴리스 | 아직 없다 — `v0.1.0+26.4.1` 로 낸다 · 1.21.8 판과 섞이지 않게 «Latest» 로 표시하지 않는다 |
 
-- **main 과 다른 것** — 26.4 에는 `LevelRenderer.renderEntity` 가 없어서, 숨긴 플레이어는 26.4 가 그릴 엔티티를 고르는 자리(`EntityRenderDispatcher.shouldRender`)에서 뺀다.
+- **main 과 다른 것** — 26.4.1 에는 `LevelRenderer.renderEntity` 가 없어서, 숨긴 플레이어는 26.4.1 이 그릴 엔티티를 고르는 자리(`EntityRenderDispatcher.shouldRender`)에서 뺀다.
   결과는 같다 — 렌더 상태가 안 생겨 몸 · Figura 파츠(월드 파츠 포함) · 이름표 · 그림자 · 든 아이템이 한 번에 빠진다.
   이름이 바뀐 API 둘: `ResourceLocation` → `Identifier` · `PayloadTypeRegistry.playS2C()` → `clientboundPlay()`.
 - 빌드: JDK 25 · 매핑 없는 Loom 1.19.7(26.x 는 난독화가 없다) · Gradle 9.8 · `.libs/` 에 `figura-0.1.6.25+26.4-fabric-mc.jar` → `build/libs/figura_flashback-0.1.0+26.4.jar`
