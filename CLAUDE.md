@@ -12,7 +12,7 @@
 ## GitHub · 버전
 
 - `kwangsoo-assemble/MCmod_FiguraFlashback` · 작업본을 그대로 올린다 · 매듭마다 로컬 커밋 → 하네스 `repos.py publish figura_flashback`
-- 자체 모드라 버전은 `0.MINOR.PATCH`(`gradle.properties` `mod_version`) · jar 코드가 바뀌면 올리고 🎬 뒤 `repos.py release figura_flashback`
+- 자체 모드라 버전은 `0.MINOR.PATCH`(`gradle.properties` `mod_version`) · jar 코드가 바뀌면 올리고 이 PC 시험이 통과하면 그 턴에 `repos.py release figura_flashback`
 - 코어 API(`pinAvatarData` · `getPinSource` · `addAvatarLoadListener`)에 기댄다 — 코어 `0.1.6.5` 이상(`fabric.mod.json` `figura >=`)
 
 ## 구조
