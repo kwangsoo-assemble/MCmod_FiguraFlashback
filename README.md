@@ -3,6 +3,8 @@
 > An add-on that connects [Flashback](https://modrinth.com/mod/flashback) replays with a **custom Figura fork** ([MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork)) — Minecraft **1.21.8**, Fabric, client only.
 > Made with AI tools.
 
+> **Builds** — `main` is the Minecraft 26.4.1 build (see "26.4.1 build (main)" below) · the 1.21.8 build is on the [`1.21.8`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/1.21.8) branch.
+
 ## At a glance
 
 | Item | Value |
@@ -41,23 +43,23 @@ Code: `mixin/LevelRendererMixin.java`
 That is a feature of the **core fork**, not this add-on — right-click a player with a debug stick to open a wardrobe for them (works outside replays too).
 See [MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork) README §17.
 
-## 26.4.1 branch (test build)
+## 26.4.1 build (main)
 
-There is a separate test branch, [`26.4.1`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/26.4.1), for Minecraft **26.4.1**.
-`main` (1.21.8) is unchanged, and this README is kept identical on both branches (`main` and `26.4.1`).
+Since 2026-12-18, `main` is the Minecraft **26.4.1** build. The 1.21.8 build moved to the [`1.21.8`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/1.21.8) branch.
+This README is kept identical on both branches (`main` and `1.21.8`). Outside this section it describes the 1.21.8 build; this section lists what differs on 26.4.1.
 
 | Item | Value |
 |---|---|
 | Minecraft | 26.4.1 (Fabric) |
 | Java | 25 |
 | Mod version | `0.1.0+26.4.1` |
-| Requires | Fabric API `0.169.5+26.4.1` · the `26.4.1` branch of MCmod_Figura_quadaFork (`0.1.6.25+26.4`) · Flashback `0.50.0` or later |
-| Release | Not yet — it will be `v0.1.0+26.4.1`, not marked as "Latest", so it does not get mixed up with the 1.21.8 releases |
+| Requires | Fabric API `0.169.5+26.4.1` · `main` of MCmod_Figura_quadaFork (26.4.1 · built against the `0.1.6.25+26.4` jar) · Flashback `0.50.0` or later |
+| Release | `v0.1.0+26.4.1` (2026-12-20) — "Latest" on `main` · 1.21.8 releases use tags without a suffix |
 
-- **Differences from `main`** — 26.4.1 has no `LevelRenderer.renderEntity`, so hidden players are cut where 26.4.1 picks the entities to draw (`EntityRenderDispatcher.shouldRender`).
+- **Differences from the 1.21.8 build** — 26.4.1 has no `LevelRenderer.renderEntity`, so hidden players are cut where 26.4.1 picks the entities to draw (`EntityRenderDispatcher.shouldRender`).
   The result is the same: no render state is made for them, so the body, Figura parts (world parts too), name tag, shadow and held items all disappear together.
   Two renamed APIs: `ResourceLocation` → `Identifier` · `PayloadTypeRegistry.playS2C()` → `clientboundPlay()`.
-- Build: JDK 25 · Loom 1.19.7 without mappings (26.x is not obfuscated) · Gradle 9.8 · put `figura-0.1.6.25+26.4-fabric-mc.jar` in `.libs/` → `build/libs/figura_flashback-0.1.0+26.4.jar`
+- Build: JDK 25 · Loom 1.19.7 without mappings (26.x is not obfuscated) · Gradle 9.8 · put `figura-0.1.6.25+26.4-fabric-mc.jar` in `.libs/` → `build/libs/figura_flashback-0.1.0+26.4.1.jar`
 
 ## Building
 
@@ -83,6 +85,8 @@ MIT (`LICENSE`).
 
 > [Flashback](https://modrinth.com/mod/flashback) 리플레이와 **커스텀 포크 Figura**([MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork))를 잇는 애드온이다 — Minecraft **1.21.8** · Fabric · 클라이언트 전용.
 > AI 도구로 만들었다.
+
+> **판** — `main` 은 Minecraft 26.4.1 판이다(아래 «26.4.1 판 (main)») · 1.21.8 판은 가지 [`1.21.8`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/1.21.8).
 
 ## 한눈에
 
@@ -122,23 +126,23 @@ Flashback 은 «내보낼 때 숨김» 을 켠 플레이어를 투명화 상태�
 이 애드온이 아니라 **코어 포크**의 기능이다 — 디버그 막대기로 플레이어를 우클릭하면 «남 세팅용 옷장» 이 열린다(리플레이 밖에서도 된다).
 [MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork) README §17.
 
-## 26.4.1 가지 (시험판)
+## 26.4.1 판 (main)
 
-Minecraft **26.4.1** 용 시험 가지 [`26.4.1`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/26.4.1) 가 따로 있다.
-main(1.21.8)은 그대로이고, 이 README 는 두 가지(`main` · `26.4.1`)에 같은 글로 둔다.
+2026-12-18 부터 `main` 이 Minecraft **26.4.1** 판이다. 1.21.8 판은 가지 [`1.21.8`](https://github.com/kwangsoo-assemble/MCmod_FiguraFlashback/tree/1.21.8) 로 옮겼다.
+이 README 는 두 가지(`main` · `1.21.8`)에 같은 글로 둔다. 이 절 밖의 설명은 1.21.8 판 기준이고, 여기에는 26.4.1 판에서 다른 것을 적는다.
 
 | 항목 | 값 |
 |---|---|
 | 게임 버전 | Minecraft 26.4.1 (Fabric) |
 | Java | 25 |
 | 모드 버전 | `0.1.0+26.4.1` |
-| 필요한 것 | Fabric API `0.169.5+26.4.1` · MCmod_Figura_quadaFork 의 `26.4.1` 가지 (`0.1.6.25+26.4`) · Flashback `0.50.0` 이상 |
-| 릴리스 | 아직 없다 — `v0.1.0+26.4.1` 로 낸다 · 1.21.8 판과 섞이지 않게 «Latest» 로 표시하지 않는다 |
+| 필요한 것 | Fabric API `0.169.5+26.4.1` · MCmod_Figura_quadaFork 의 `main` (26.4.1 · `0.1.6.25+26.4` jar 로 빌드) · Flashback `0.50.0` 이상 |
+| 릴리스 | `v0.1.0+26.4.1`(2026-12-20) — `main` 의 «Latest» · 1.21.8 판 릴리스는 꼬리 없는 태그다 |
 
-- **main 과 다른 것** — 26.4.1 에는 `LevelRenderer.renderEntity` 가 없어서, 숨긴 플레이어는 26.4.1 이 그릴 엔티티를 고르는 자리(`EntityRenderDispatcher.shouldRender`)에서 뺀다.
+- **1.21.8 판과 다른 것** — 26.4.1 에는 `LevelRenderer.renderEntity` 가 없어서, 숨긴 플레이어는 26.4.1 이 그릴 엔티티를 고르는 자리(`EntityRenderDispatcher.shouldRender`)에서 뺀다.
   결과는 같다 — 렌더 상태가 안 생겨 몸 · Figura 파츠(월드 파츠 포함) · 이름표 · 그림자 · 든 아이템이 한 번에 빠진다.
   이름이 바뀐 API 둘: `ResourceLocation` → `Identifier` · `PayloadTypeRegistry.playS2C()` → `clientboundPlay()`.
-- 빌드: JDK 25 · 매핑 없는 Loom 1.19.7(26.x 는 난독화가 없다) · Gradle 9.8 · `.libs/` 에 `figura-0.1.6.25+26.4-fabric-mc.jar` → `build/libs/figura_flashback-0.1.0+26.4.jar`
+- 빌드: JDK 25 · 매핑 없는 Loom 1.19.7(26.x 는 난독화가 없다) · Gradle 9.8 · `.libs/` 에 `figura-0.1.6.25+26.4-fabric-mc.jar` → `build/libs/figura_flashback-0.1.0+26.4.1.jar`
 
 ## 빌드
 
