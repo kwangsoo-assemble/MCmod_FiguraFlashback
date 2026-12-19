@@ -1,6 +1,6 @@
 # figura_flashback — Flashback 리플레이 ↔ Figura 포크 애드온 (MC 1.21.8 · Fabric · 클라 전용)
 
-설계 정본: 하네스 `projects/mc_repositories/design/플래시백_애드온/plan.md` (M42) · 한글 README 원본: 하네스 `projects/mc_repositories/readme_ko/MCmod_FiguraFlashback.md`
+설계 정본: 하네스 `projects/mc_repositories/design/플래시백_애드온/plan.md` (M42) · 위키 원본(README 는 영어 겉장): 하네스 `projects/mc_repositories/wiki/MCmod_FiguraFlashback/`
 
 ## 빌드
 
